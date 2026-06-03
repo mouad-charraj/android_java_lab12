@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">lab12</string>
+    <string name="title_activity_maps">Google Maps - Localisation</string>
+    <string name="author_name">Réalisé par CHARRAJ Mouad aka ZERO-XR7</string>
+    <string name="provider_enabled">Le fournisseur %s est maintenant activé</string>
+    <string name="provider_disabled">Le fournisseur %s est maintenant désactivé</string>
+    <string name="provider_new_status">Le fournisseur %1$s a maintenant un nouveau statut : %2$s</string>
+    <string name="new_location">Nouvelle Position : Latitude = %1$s, Longitude = %2$s, Altitude = %3$s avec une précision de %4$s mètres</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_mouad">#1E3A8A</color> <!-- Royal Blue -->
+    <color name="primary_light_mouad">#3B82F6</color>
+    <color name="primary_dark_mouad">#1D4ED8</color>
+    <color name="accent_mouad">#F59E0B</color> <!-- Gold/Amber -->
+    <color name="bg_gradient_start_mouad">#0F172A</color> <!-- Deep Slate -->
+    <color name="bg_gradient_end_mouad">#1E293B</color>
+    <color name="card_bg_mouad">#1E293B</color>
+    <color name="card_stroke_mouad">#334155</color>
+    <color name="text_primary_mouad">#F8FAFC</color>
+    <color name="text_secondary_mouad">#94A3B8</color>
+</resources>
